@@ -12,28 +12,27 @@ We synthesized long-term (≥ 5 yr) datasets to test the effects of compound glo
 ## Repo Structure
 
 ```
-1_Data_and_Harmonization/
-├── intermediate_scripts/                  
-|   ├── 00_intermediate_NETWORK_SITE.R    # Downloads/harmonizes datasets for a specific site
-|   └── 01_intermediate_harmonize.R       # Combines cleaned datasets from across all sites     
-├── functions.R                           # Functions used in intermediate_scripts
-├── processing_harmonized.R               # Data harmonizing script (used for final analysis)
-└── quick_harmonization.R                 # Quick and dirty harmonization script
-```
-
-```
-2_Models/
-```
-
-```
-3_Posthoc_Analyses/
-├── site_exploration.R                    # Post-hoc analyses of site specific explanatory factors
-├── species_exploration.R                 # Post-hoc analyses of species specific explanatory factors
-└── species_exploration_marg.R            # Post-hoc analyses of species specific explanatory factors on marginal effects
-```
-
-```
-4_Miscellaneous/                          # Miscellaneous data viz scripts 
+seecr-driver-scales/
+|
+├── 1_Data_and_Harmonization/
+|   ├── intermediate_scripts/                  
+|   |   ├── 00_intermediate_NETWORK_SITE.R    # Downloads/harmonizes datasets for a specific site
+|   |   └── 01_intermediate_harmonize.R       # Combines cleaned datasets from across all sites     
+|   ├── functions.R                           # Functions used in intermediate_scripts
+|   ├── processing_harmonized.R               # Data harmonizing script (used for final analysis)
+|   └── quick_harmonization.R                 # Quick and dirty harmonization script
+|
+├── 2_Models/
+|   ├── Stan_Scripts/      # Stan code for Bayesian modeling
+|   └── model_fitting/     # Scripts for fitting models at individual, population, and community levels
+|
+├── 3_Posthoc_Analyses/
+|   ├── overlapspecies_comparison.R      # Comparison of a species response across sites
+|   ├── site_exploration.R               # Effect of site specific factors
+|   ├── species_exploration.R            # Effect of species specific traits
+|   └── species_exploration_marg.R       # Effect of species specific traits on marginal effects
+|
+└── 4_Miscellaneous/      # Miscellaneous data viz scripts & output
 ```
 
 ## Data Sources

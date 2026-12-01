@@ -7,7 +7,7 @@ This working group was part of the [LTER Network's](https://lternet.edu) first c
 
 ## Project Description
 
-We synthesized long-term (≥ 5 yr) datasets to test the effects of compound global change stressors (temperature, dissolved oxygen (DO), and their interaction) at different ecological scales (individual (body size), population (abundances), and community (species richness) in fishes across the continental United States. This study provides baselines expectations of how temperature and DO individually and interactively impact North American fishes across scales in the era of global change. 
+We synthesized long-term (≥5 year) datasets to test the effects of compound global change stressors (temperature, dissolved oxygen (DO)) in fishes at different ecological scales (individual (body size), population (abundances), and community (species richness) at sites across the continental United States. This study provides baselines expectations of how temperature and DO individually and interactively impact North American fishes across ecological scales in the era of global change. 
 
 ## Repo Structure
 
@@ -37,21 +37,21 @@ seecr-driver-scales/
 
 ## Data Sources
 
-| Network | Site code | Site name | DOI | 
+| Network | Site code | Site name | Data source (DOI) | 
 | ------------- | ------------- | ------------- | ------------- |
-|NEON| ARIK  | Arikaee River NEON | 10.48443/ap3d-rp07 |
-|NEON| HOPB | Lower Hop Brook NEON | 10.48443/ap3d-rp07 |
+|NEON| ARIK  | Arikaee River | 10.48443/ap3d-rp07 |
+|NEON| HOPB | Lower Hop Brook | 10.48443/ap3d-rp07 |
 |NEON| LEWI | Lewis Run NEON | 10.48443/ap3d-rp07 |
-|NEON| MAYF | Mayfield Creek NEON  | 10.48443/ap3d-rp07 |
-|NEON| MCDI | McDiffett Creek NEON |10.48443/ap3d-rp07 |
-|NEON| POSE | Posey Creek NEON | 10.48443/ap3d-rp07 |
-|NEON| PRIN | Pringle Creek NEON |10.48443/ap3d-rp07 |
-|NEON| WALK | Walker Branch NEON |10.48443/ap3d-rp07 |
-|NPS| HTLN | NPS Heartland Inventory & Monitoring Network | 10.57830/2303237| 
+|NEON| MAYF | Mayfield Creek  | 10.48443/ap3d-rp07 |
+|NEON| MCDI | McDiffett Creek |10.48443/ap3d-rp07 |
+|NEON| POSE | Posey Creek | 10.48443/ap3d-rp07 |
+|NEON| PRIN | Pringle Creek |10.48443/ap3d-rp07 |
+|NEON| WALK | Walker Branch |10.48443/ap3d-rp07 |
+|NPS| HTLN | Heartland Inventory & Monitoring Network | 10.57830/2303237| 
 |LTER| NTL | Northern Temperate Lakes LTER |Fish abundance: 10.6073/pasta/ce6129fe4a58ade1fc717d301e7ef9fb; Fish length: 10.6073/pasta/956986ea322fb8d9de57c66e018136e8; Environmental: 10.6073/pasta/be287e7772951024ec98d73fa94eec08|
 |LTER| SBC | Santa Barbara Coastal LTER | Fish: 10.6073/pasta/ff9a71788471df002469598b432f3cae; Environmental: 10.6073/pasta/c43e00b14e8ad27efef598323039220a |
 |UCD| SUMA | Suisun Marsh | 10.6073/pasta/8e83d00acabe9754bf87d39f7e18e476 |
-|USGS| ERIE | USGS Lake Erie |10.5066/P1YPU5VN |
+|USGS| ERIE | Lake Erie |10.5066/P1YPU5VN |
 |LTER| VCR | Virginia Coastal Reserve LTER |Fish (2012-2018): 10.6073/pasta/b952f894474a3cde15a9ae8a76ef87f4; Fish (2019-2024): 10.6073/pasta/a1d3b49f7f9da60e97a7c3155df45531; Enviromental: 10.6073/pasta/2bd65ce4cd152eb069f510d12a19520d|
 
 Note that sites not listed above but included in `1_Data_and_Harmonization/intermediate_scripts` (e.g., LTER MCR, NEON CARI, etc.) were initially evaluated for their suitability in this analysis, but were excluded because they did not meet data requirements (e.g., insufficient dataset length, lack of environmental data). 

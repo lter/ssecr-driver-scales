@@ -16,7 +16,7 @@ seecr-driver-scales/
 |
 ├── 1_Data_and_Harmonization/
 |   ├── intermediate_scripts/                  
-|   |   ├── 00_intermediate_NETWORK_SITE.R    # Downloads/harmonizes datasets for a specific site
+|   |   ├── 00_intermediate_NETWORK_SITE.R    # Downloads/harmonizes fish and environmental dataset(s) for a site (one script per site)
 |   |   └── 01_intermediate_harmonize.R       # Combines cleaned datasets from across all sites     
 |   ├── functions.R                           # Functions used in intermediate_scripts
 |   ├── processing_harmonized.R               # Data harmonizing script (used for final analysis)

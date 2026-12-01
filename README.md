@@ -7,27 +7,55 @@ This working group was part of the [LTER Network's](https://lternet.edu) first c
 
 ## Project Description
 
-Global changes are affecting organisms across ecological scales, but we often lack baseline knowledge of how responses at one scale correspond with unmeasured effects at other scales. To complicate matters further, global change stressors do not act in isolation and interactions between stressors may be unpredictable. While challenging, studies that consider both multiple scales and multiple stressors are necessary to develop a realistic understanding of systems' sensitivity to global change. Aquatic ecosystems are faced with various potentially interactive stressors like rising temperatures and hypoxia. These stressors are associated with negative effects on fishes at different ecological scales, though results are not always uniform. We synthesized long-term (≥ 5 yr) datasets to test the effects of temperature, dissolved oxygen (DO), and their interaction on body size, population abundance, and community diversity of fishes across the continental United States. This study provides baselines expectations of how temperature and DO individually and interactively impact North American fishes across scales in the era of global change. 
+We synthesized long-term (≥ 5 yr) datasets to test the effects of compound global change stressors (temperature, dissolved oxygen (DO), and their interaction) at different ecological scales (individual (body size), population (abundances), and community (species richness) in fishes across the continental United States. This study provides baselines expectations of how temperature and DO individually and interactively impact North American fishes across scales in the era of global change. 
 
-## Script Explanations
+## Repo Structure
 
-`scripts/intermediate_scripts/`
-  - `00_intermediate_LTER_NTL.R`: Downloads/harmonizes datasets for Northern Temperate Lakes LTER
-  - `00_intermediate_LTER_SBC.R`: Downloads/harmonizes datasets for Santa Barbara Coastal LTER
-  - `00_intermediate_LTER_VCR.R`: Downloads/harmonizes datasets for Virginia Coastal Reserve LTER
-  - `00_intermediate_NEON_ARIK.R`: Downloads/harmonizes datasets for Arikaee River NEON site
-  - `00_intermediate_NEON_HOPB.R`: Downloads/harmonizes datasets for Lower Hop Brook NEON site
-  - `00_intermediate_NEON_LEWI.R`: Downloads/harmonizes datasets for Lewis Run NEON site
-  - `00_intermediate_NEON_MAYF.R`: Downloads/harmonizes datasets for Mayfield Creek NEON site
-  - `00_intermediate_NEON_MCDI.R`: Downloads/harmonizes datasets for McDiffett Creek NEON site
-  - `00_intermediate_NEON_POSE.R`: Downloads/harmonizes datasets for Posey Creek NEON site
-  - `00_intermediate_NEON_PRIN.R`: Downloads/harmonizes datasets for Pringle Creek NEON site
-  - `00_intermediate_NEON_WALK.R`: Downloads/harmonizes datasets for Walker Branch NEON site
-  - `00_intermediate_NPS_HTLN.R`: Downloads/harmonizes datasets for National Park Service Heartland Inventory & Monitoring Network sites
-  - `00_intermediate_UCD_SUMA.R`: Downloads/harmonizes datasets for University of California, Davis Suisun Marsh site
-  - `00_intermediate_USGS_ERIE.R`: Downloads/harmonizes datasets for USGS Lake Erie sites
-  - `01_intermediate_harmonize.R`: Combines cleaned datasets from across all sites
+```
+1_Data_and_Harmonization/
+├── intermediate_scripts/                  
+|   ├── 00_intermediate_NETWORK_SITE.R    # Downloads/harmonizes datasets for a specific site
+|   └── 01_intermediate_harmonize.R       # Combines cleaned datasets from across all sites     
+├── functions.R                           # Functions used in intermediate_scripts
+├── processing_harmonized.R               # Data harmonizing script (used for final analysis)
+└── quick_harmonization.R                 # Quick and dirty harmonization script
+```
 
+```
+2_Models/
+```
+
+```
+3_Posthoc_Analyses/
+├── site_exploration.R                    # Post-hoc analyses of site specific explanatory factors
+├── species_exploration.R                 # Post-hoc analyses of species specific explanatory factors
+└── species_exploration_marg.R            # Post-hoc analyses of species specific explanatory factors on marginal effects
+```
+
+```
+4_Miscellaneous/                          # Miscellaneous data viz scripts 
+```
+
+## Data Sources
+
+| Network | Site code | Site name | DOI | 
+| ------------- | ------------- | ------------- | ------------- |
+|NEON| ARIK  | Arikaee River NEON | 10.48443/ap3d-rp07 |
+|NEON| HOPB | Lower Hop Brook NEON | 10.48443/ap3d-rp07 |
+|NEON| LEWI | Lewis Run NEON | 10.48443/ap3d-rp07 |
+|NEON| MAYF | Mayfield Creek NEON  | 10.48443/ap3d-rp07 |
+|NEON| MCDI | McDiffett Creek NEON |10.48443/ap3d-rp07 |
+|NEON| POSE | Posey Creek NEON | 10.48443/ap3d-rp07 |
+|NEON| PRIN | Pringle Creek NEON |10.48443/ap3d-rp07 |
+|NEON| WALK | Walker Branch NEON |10.48443/ap3d-rp07 |
+|NPS| HTLN | NPS Heartland Inventory & Monitoring Network | 10.57830/2303237| 
+|LTER| NTL | Northern Temperate Lakes LTER |Fish abundance: 10.6073/pasta/ce6129fe4a58ade1fc717d301e7ef9fb; Fish length: 10.6073/pasta/956986ea322fb8d9de57c66e018136e8; Environmental: 10.6073/pasta/be287e7772951024ec98d73fa94eec08|
+|LTER| SBC | Santa Barbara Coastal LTER | Fish: 10.6073/pasta/ff9a71788471df002469598b432f3cae; Environmental: 10.6073/pasta/c43e00b14e8ad27efef598323039220a |
+|UCD| SUMA | Suisun Marsh | 10.6073/pasta/8e83d00acabe9754bf87d39f7e18e476 |
+|USGS| ERIE | USGS Lake Erie |10.5066/P1YPU5VN |
+|LTER| VCR | Virginia Coastal Reserve LTER |Fish (2012-2018): 10.6073/pasta/b952f894474a3cde15a9ae8a76ef87f4; Fish (2019-2024): 10.6073/pasta/a1d3b49f7f9da60e97a7c3155df45531; Enviromental: 10.6073/pasta/2bd65ce4cd152eb069f510d12a19520d|
+
+Note that sites not listed above but included in `1_Data_and_Harmonization/intermediate_scripts` (e.g., LTER MCR, NEON CARI, etc.) were initially evaluated for their suitability in this analysis, but were excluded because they did not meet data requirements (e.g., insufficient dataset length, lack of environmental data). 
 
 ## Supplementary Resources
 

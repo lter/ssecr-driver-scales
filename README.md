@@ -17,6 +17,8 @@ seecr-driver-scales/
 ├── 1_Data_and_Harmonization/
 |   ├── intermediate_scripts/                  
 |   |   ├── 00_intermediate_NETWORK_SITE.R    # Downloads/harmonizes fish and environmental dataset(s) for a site (one script per site)
+|   |   |                                     # * IMPORTANT NOTE: Due to new authentication requirements, both EDI and NEON data require API keys
+|   |   |                                     # ** IMPORTANT NOTE: NEON scripts will download the most recent data release
 |   |   └── 01_intermediate_harmonize.R       # Combines cleaned datasets from across all sites     
 |   ├── functions.R                           # Functions used in intermediate_scripts
 |   ├── processing_harmonized.R               # Data harmonizing script (used for final analysis)
@@ -34,6 +36,9 @@ seecr-driver-scales/
 |
 └── 4_Miscellaneous/      # Miscellaneous data viz scripts & output
 ```
+Notes:\
+\* To set up API keys in R prior to running scripts, refer to [EDI](https://docs.ropensci.org/EDIutils/articles/evaluate_and_upload.html) and [NEON](https://www.neonscience.org/resources/learning-hub/tutorials/api-token-setup) documentation.\
+\** To download only the NEON data used in this analysis (through 2024), add `release = "RELEASE-2025"` to `neon_download()` function.
 
 ## Data Sources
 

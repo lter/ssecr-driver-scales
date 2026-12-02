@@ -7,7 +7,7 @@ This working group was part of the [LTER Network's](https://lternet.edu) first c
 
 ## Project Description
 
-We synthesized long-term (≥5 year) datasets to test the effects of compound global change stressors (temperature, dissolved oxygen (DO)) in fishes at different ecological scales (individual (body size), population (abundances), and community (species richness) at sites across the continental United States. This study provides baselines expectations of how temperature and DO individually and interactively impact North American fishes across ecological scales in the era of global change. 
+We synthesized long-term (≥5 year) datasets to test the effects of compound global change stressors (temperature, dissolved oxygen (DO)) on fishes at sites across the continental United States at different ecological scales: individual (body size), population (abundances), and community (species richness). This study provides baseline expectations of how temperature and DO individually and interactively impact North American fishes across ecological scales in the era of global change. 
 
 ## Repository Structure
 
